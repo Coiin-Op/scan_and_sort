@@ -1,0 +1,34 @@
+# Recoll / Library Brain
+*.db
+*.bin
+*.idx
+*.cache
+
+# Recoll index
+xapiandb/
+.git
+.idea
+.venv
+venv
+
+# Virtual environments
+venv/
+.env/
+
+# Python junk
+__pycache__/
+*.pyc
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# VS junk
+.vs/
+
+# IGNORE LIBRARY DATA
+organized_books/
+books/
+*.pdf
+*.epub
+*.txt
